@@ -1,4 +1,4 @@
-Hi, I'm Anand Raj
+# Hi, I'm Anand Raj
 
 B.Tech student in Computer Science and Artificial Intelligence at IIIT-Delhi, graduating in 2028.
 
